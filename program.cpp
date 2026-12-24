@@ -265,7 +265,7 @@ int main()
     int count = 0;
     budget_data budget;
 
-    open_window("Expense Tracker", 1000, 680);
+    open_window("Budget Tracker", 1000, 680);
 
     // Load built-in system font (delete the two lines that don't match your OS)
     load_font("ui", "C:/Windows/Fonts/arial.ttf");                         // Windows
@@ -423,6 +423,6 @@ int main()
     delete[] totals;
     totals = nullptr;
 
-    close_window("Expense Tracker");
+    close_window("Budget Tracker");
     return 0;
 }

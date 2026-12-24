@@ -1,4 +1,4 @@
-# Expense Tracker
+# Budget Tracker
 
 A desktop budget tracker written in C++. Set a budget, add your expenses, and see where the money goes on a live bar chart.
 
